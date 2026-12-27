@@ -36,6 +36,23 @@ An AI-assisted chatbot is integrated to provide students with an additional inte
 - Complaint tag management.
 - Complaint assignment and status management.
 
+## Application Screenshots
+
+### Welcome Page
+![Welcome Page](screenshots/01-welcome-page.png)
+
+### Student Dashboard
+![Student Dashboard](screenshots/02-student-dashboard.png)
+
+### Officer Dashboard
+![Officer Dashboard](screenshots/03-officer-dashboard.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/04-admin-dashboard.png)
+
+### AI Chatbot
+![AI Chatbot](screenshots/05-ai-chatbot.png)
+
 ## Technology Stack
 
 | Layer | Technologies |
